@@ -141,3 +141,8 @@ The following Minecraft launchers are known to support pre-launch commands, and 
 - ATLauncher
 
 Other launchers such as CurseForge, Modrinth, Lunar Client, and Badlion Client have not been tested to support pre-launch commands. Thus, the packwiz program cannot automatically keep your modlist updated on launch. If you prefer to use these launchers, you will need to run the java command yourself to keep your modlist updated.
+
+Mods added to this list are purposeful and checked for malware with the following scanners:
+- VirusTotal YARA-X
+- MCAntiMalware.jar
+- jNeedle.jar
