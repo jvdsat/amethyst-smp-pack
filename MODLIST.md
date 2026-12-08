@@ -1,6 +1,6 @@
 # Amethyst Server Modlist 
 
-Total mods: 106 
+Total mods: 107 
 
 ## Adventure & Content
 
@@ -39,6 +39,7 @@ Total mods: 106
 
 * Anvil Never Too Expensive
 * Dis-Enchanting Table
+* Immersive Engineering
 * Traveler's Backpack
 * VeinMiner
 * VeinMiner Enchantment
