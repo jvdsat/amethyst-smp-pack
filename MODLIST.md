@@ -1,6 +1,6 @@
 # Amethyst Server Modlist 
 
-Total mods: 106 
+Total mods: 108 
 
 ## Adventure & Content
 
@@ -30,6 +30,10 @@ Total mods: 106
 * Applied Energistics 2
 * Sophisticated Storage
 
+## Technology
+
+* Mekanism Generators
+
 ## Decoration
 
 * Cosmetic Armor Reworked
@@ -39,6 +43,7 @@ Total mods: 106
 
 * Anvil Never Too Expensive
 * Dis-Enchanting Table
+* Mekanism
 * Traveler's Backpack
 * VeinMiner
 * VeinMiner Enchantment

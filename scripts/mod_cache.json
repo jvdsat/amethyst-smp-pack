@@ -660,5 +660,19 @@
         "categories": [
             "utility"
         ]
+    },
+    "Ce6I4WUE": {
+        "name": "Mekanism",
+        "shortname": "mekanism",
+        "categories": [
+            "technology"
+        ]
+    },
+    "OFVYKsAk": {
+        "name": "Mekanism Generators",
+        "shortname": "mekanism-generators",
+        "categories": [
+            "technology"
+        ]
     }
 }
