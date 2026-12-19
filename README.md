@@ -12,9 +12,6 @@ mc.jvdsat.net
 https://map.jvdsat.net
 ```
 
-# Prerequisites
-1. Whitelist yourself on this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdoCBcKFSYoIytfGUFq6z5je2Ee2NhS0q0q0RN6ZmQhWYP8Tg/viewform?usp=sharing&ouid=100027547836001925957)
-
 Minimum Specs: (my laptop - 10 chunk render distance on 40 fps)
 - Intel 13th Gen i5-1335U (laptop)
 - Iris Xe Graphics
@@ -26,12 +23,13 @@ Recommended Specs:
 - 6144 to 8192 MB RAM
 
 # SETUP GUIDE
-### 1. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, you might have to manually sync your mods every once in awhile. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
-### 2. Create a Minecraft 1.21.1 instance with NeoForge 21.1.256 modloader
-### 3. Launch the instance, then close Minecraft
-### 4. Download the packwiz installer bootstrap jar at https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/v0.0.3 
+### 1. Whitelist yourself on this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdoCBcKFSYoIytfGUFq6z5je2Ee2NhS0q0q0RN6ZmQhWYP8Tg/viewform?usp=sharing&ouid=100027547836001925957)
+### 2. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, you might have to manually sync your mods every once in awhile. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
+### 3. Create a Minecraft 1.21.1 instance with NeoForge 21.1.256 modloader
+### 4. Launch the instance, then close Minecraft
+### 5. Download the packwiz installer bootstrap jar at https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/v0.0.3 
 
-### 5. If your minecraft folder has a "mods" folder, place the "packwiz-installer-bootstrap.jar" file next to it: (NOT inside the mods folder)
+### 6. If your minecraft folder has a "mods" folder, place the "packwiz-installer-bootstrap.jar" file next to it: (NOT inside the mods folder)
 Example: ...\instances\1.21.1\minecraft
   - cache
   - config
@@ -81,19 +79,19 @@ If your launcher has a more complex folder structure, you can download the mods 
     - packwiz.json
     - packwiz-installer-bootstrap.jar
 
-### 6. RECOMMENDED OPTIONS
+### 7. RECOMMENDED OPTIONS
 1. After you launch the game once, close the game.
 2. Download the 'options.txt' in this project, and overwrite the existing 'options.txt' in the main minecraft folder (next to packwiz-installer-bootstrap.jar). The 'options.txt' in this project has recommended keybinds, volume, settings, etc. and clears out many of the overlapping keybinds.
 
-### 6b. OPTIONAL CLIENT SIDE MODS
+### 7b. OPTIONAL CLIENT SIDE MODS
 - Fullbright https://modrinth.com/mod/fullbright-forge
 - 3D Skin Layers
 
-### 7. Finish
+### 8. Finish
 - You should be ready to go. Launch your instance.
 - A BetterX window will appear on launch. Select anything you want and click Proceed.
 
-### 8. In game options
+### 9. In game options
 Disable purple arrows on inventory slots & disable warning message when tools are about to break:
 1. Open Inventory
 2. Click triple line in top left (inventory profiles next general config menu) 
