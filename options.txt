@@ -16,13 +16,13 @@ fullscreen:false
 gamma:1.0
 graphicsMode:0
 guiScale:3
-maxFps:120
+maxFps:60
 mipmapLevels:2
 narrator:0
 particles:1
 reducedDebugInfo:false
 renderClouds:"fast"
-renderDistance:8
+renderDistance:4
 simulationDistance:5
 screenEffectScale:0.0
 soundDevice:""
