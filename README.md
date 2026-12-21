@@ -25,7 +25,7 @@ RAM ALLOCATION
 
 16 GB Laptops: 
 - Set 4096 MB RAM as default
-- Close browser and other unneeded apps. 
+- Close browser and other unneeded apps. I can run Discord as app.
 
 16 GB+ Desktops:
 - Increase to 5120 MB RAM with shaders.
