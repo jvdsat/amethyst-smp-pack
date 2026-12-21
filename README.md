@@ -11,21 +11,30 @@ mc.jvdsat.net
 ```
 https://map.jvdsat.net
 ```
+Minimum Specs
+- Modern Intel i5 or AMD Ryzen 5 Laptop
+- Integrated Graphics (e.g. Iris Xe Graphics)
 
-Minimum Specs: (my laptop - 10 chunk render distance on 40 fps)
+RAM ALLOCATION
+8 GB Laptops: 
+- Set 3072 MB RAM
+- Keep render distance at 6 chunks
+- Close browser and other unneeded apps. Discord might work but I can't test it.
+
+16 GB Laptops/Desktops: 
+- Set 4096 MB RAM as default
+- Increase to 5120 MB RAM with shaders.
+
+My laptop 
+- 6 chunk render distance, 60 fps. No shaders, no distant horizons. Smooth gameplay, can fly with trident & Elytra.
 - Intel 13th Gen i5-1335U (laptop)
 - Iris Xe Graphics
-- 5120 MB RAM
-
-Recommended Specs:
-- Modern Intel i5 or AMD Ryzen 5
-- Dedicated graphics
-- 6144 to 8192 MB RAM
+- 16 GB RAM total. I assign 4096 MB RAM to the Minecraft instance
 
 # SETUP GUIDE
 ### 1. Whitelist yourself on this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdoCBcKFSYoIytfGUFq6z5je2Ee2NhS0q0q0RN6ZmQhWYP8Tg/viewform?usp=sharing&ouid=100027547836001925957)
-### 2. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, you might have to manually sync your mods every once in awhile. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
-### 3. Create a Minecraft 1.21.1 instance with NeoForge 21.1.256 modloader
+### 2. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, but will need to manually update your mods with a command. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
+### 3. Create a Minecraft 1.21.1 instance with NeoForge 21.1.256 modloader. Read above for the RAM allocation.
 ### 4. Launch the instance, then close Minecraft
 ### 5. Download the packwiz installer bootstrap jar at https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/v0.0.3 
 
@@ -116,7 +125,7 @@ Once on the server, you should be aware of the following:
 
 MKT Essentials
 - Once you have a small base, create a 'home' with /sethome that you can teleport back to
-- Use /rtp to move around the map randomly to explore new areas. Note you could teleport beyond the world border and die instantly.
+- Use /rtp to teleport to a random location on the map
 - Invite people to teleport to you with /tphere
 - Request to teleport to someone with /tpa
 
