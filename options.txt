@@ -7,7 +7,7 @@ entityShadows:false
 forceUnicodeFont:false
 japaneseGlyphVariants:false
 fov:1.0
-fovEffectScale:0.5
+fovEffectScale:0.25
 darknessEffectScale:0.0
 glintSpeed:0.5
 glintStrength:0.75
@@ -96,7 +96,7 @@ key_key.right:key.keyboard.d
 key_key.jump:key.keyboard.space
 key_key.sneak:key.keyboard.left.shift
 key_key.sprint:key.keyboard.left.control
-key_key.drop:key.keyboard.y
+key_key.drop:key.keyboard.q
 key_key.inventory:key.keyboard.e
 key_key.chat:key.keyboard.enter
 key_key.playerlist:key.keyboard.grave.accent
@@ -150,7 +150,7 @@ key_key.tacz.inspect.desc:key.keyboard.unknown
 key_key.tacz.reload.desc:key.keyboard.r
 key_key.tacz.shoot.desc:key.mouse.left
 key_key.tacz.interact.desc:key.keyboard.o
-key_key.tacz.fire_select.desc:key.keyboard.t
+key_key.tacz.fire_select.desc:key.keyboard.h
 key_key.tacz.aim.desc:key.mouse.right
 key_key.tacz.crawl.desc:key.keyboard.x
 key_key.tacz.refit.desc:key.keyboard.p
@@ -160,14 +160,14 @@ key_key.tacz.open_config.desc:key.keyboard.unknown
 key_key.travelersbackpack.inventory:key.keyboard.c
 key_key.travelersbackpack.sort:key.keyboard.unknown
 key_key.travelersbackpack.ability:key.keyboard.unknown
-key_key.travelersbackpack.cycle_tool:key.keyboard.u
+key_key.travelersbackpack.cycle_tool:key.keyboard.j
 key_key.travelersbackpack.toggle_upgrade_0:key.keyboard.unknown
 key_key.travelersbackpack.toggle_upgrade_1:key.keyboard.unknown
 key_key.travelersbackpack.toggle_upgrade_2:key.keyboard.unknown
 key_key.travelersbackpack.toggle_upgrade_3:key.keyboard.unknown
 key_key.lightmanscurrency.open_wallet:key.keyboard.f6
 key_key.lightmanscurrency.portable_atm:key.keyboard.f7
-key_key.lightmanscurrency.portable_terminal:key.keyboard.unknown
+key_key.lightmanscurrency.portable_terminal:key.keyboard.f8
 key_key.guideme.guide:key.keyboard.unknown
 key_key.special_ability:key.keyboard.unknown
 key_key.push_to_talk:key.keyboard.unknown
@@ -214,8 +214,8 @@ key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
 key_key.irons_spellbooks.spell_wheel:key.keyboard.tab
-key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.unknown
-key_key.irons_spellbooks.spellbook_cast:key.keyboard.q
+key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.t
+key_key.irons_spellbooks.spellbook_cast:key.keyboard.g
 key_key.irons_spellbooks.spell_bar_modifier:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_1:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_2:key.keyboard.unknown
@@ -234,7 +234,7 @@ key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
 key_cos.key.opencosarmorinventory:key.keyboard.unknown
 key_key.reconstructedwands.wheel:key.keyboard.b
-key_key.reconstructedwands.screen:key.keyboard.g
+key_key.reconstructedwands.screen:key.keyboard.n
 key_key.reconstructedwands.undo:key.keyboard.minus
 key_key.reconstructedwands.redo:key.keyboard.unknown
 key_gui.xaero_pac_key_open_menu:key.keyboard.apostrophe

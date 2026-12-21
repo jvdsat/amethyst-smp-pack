@@ -11,6 +11,8 @@ mc.jvdsat.net
 ```
 https://map.jvdsat.net
 ```
+Click on the rightmost side of the website to show the dimension and playerlist. Click on a player to see where they are.
+
 Minimum Specs
 - Modern Intel i5 or AMD Ryzen 5 Laptop
 - Integrated Graphics (e.g. Iris Xe Graphics)
@@ -18,11 +20,14 @@ Minimum Specs
 RAM ALLOCATION
 8 GB Laptops: 
 - Set 3072 MB RAM
-- Keep render distance at 6 chunks
-- Close browser and other unneeded apps. Discord might work but I can't test it.
+- Keep render distance at 4 chunks
+- Close browser and other apps. I would close discord unfortunately.
 
-16 GB Laptops/Desktops: 
+16 GB Laptops: 
 - Set 4096 MB RAM as default
+- Close browser and other unneeded apps. I can run Discord as app.
+
+16 GB+ Desktops:
 - Increase to 5120 MB RAM with shaders.
 
 My laptop 
@@ -100,55 +105,7 @@ If your launcher has a more complex folder structure, you can download the mods 
 - You should be ready to go. Launch your instance.
 - A BetterX window will appear on launch. Select anything you want and click Proceed.
 
-### 9. In game options
-Disable purple arrows on inventory slots & disable warning message when tools are about to break:
-1. Open Inventory
-2. Click triple line in top left (inventory profiles next general config menu) 
-3. Click Auto refill
-4. Change "show icons on enabled slots" to false
-5. Scroll down to "Notifications". Change all alerts to 'false'
-
-Sitting Mod:
-- Sit anywhere: Look straight down, double press shift, then use item (right click)
-- Sit on stair or slab: Look down on top of it and use item (right click)
-
-Revive Pets:
-- Craft a 'Pet Altar', and sacrifice a diamond to revive the pet
-- Works for cats, dogs, horses, and parrots dying to spells, fire, lava, and void damage
-
-Configure Keybinds:
-- Options... > Controls... > Keyboard
-
-# Player Guide
-
-Once on the server, you should be aware of the following:
-
-MKT Essentials
-- Once you have a small base, create a 'home' with /sethome that you can teleport back to
-- Use /rtp to teleport to a random location on the map
-- Invite people to teleport to you with /tphere
-- Request to teleport to someone with /tpa
-
-Claims - Claim chunks as your own to prevent player and creeper griefing
-1. Open Xaero's minimap with 'M'
-2. Right click a chunk (or right click and drag)
-3. Click 'Claim Selected'
-
-Exploring
-- Make use of explorer's compass and nature compass to find structures and biomes easier
-- Use the compass (right click)
-
-World Map
-- Click on the rightmost side of the website to show the dimension and playerlist. Click on a player to see where they are.
-
-EMI (item display)
-In the bottom search bar, you can use @ to filter for a mod, or # for item tags to search for items:
-- @irons
-- @l_ender
-- #minecraft:trim_materials
-- #armors/helmets
-
-<br>
+### 9. View the Playerguide for helpful tips
 
 # BACKGROUND
 The modlist is meant to be updated and changed. It may also include mods whose creators do not allow them to be included in a modpack. Thus, no modpack hosted on modrinth or curseforge is provided. Such a modpack would become outdated quickly and would go against mod creator licenses.

@@ -1,0 +1,7 @@
+The options.txt files are what I personally use.
+
+- I have cast spell on "q" instead of drop item. I moved drop item to "i".
+- I use ALT+Key for quick casting spells. Easier than a spell wheel once you have a loadout.
+
+- Other accessibility things I like:
+- Dark Mojang background, no lightning flash, no portal dizzying effects, no splash text on menu, lower sound volume
