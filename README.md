@@ -20,7 +20,7 @@ Minimum Specs
 RAM ALLOCATION
 8 GB Laptops: 
 - Set 3072 MB RAM
-- Keep render distance at 6 chunks
+- Keep render distance at 4 chunks
 - Close browser and other apps. I would close discord unfortunately.
 
 16 GB Laptops: 
