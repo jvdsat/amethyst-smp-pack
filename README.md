@@ -33,7 +33,7 @@ My laptop
 
 # SETUP GUIDE
 ### 1. Whitelist yourself on this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdoCBcKFSYoIytfGUFq6z5je2Ee2NhS0q0q0RN6ZmQhWYP8Tg/viewform?usp=sharing&ouid=100027547836001925957)
-### 2. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, you might have to manually sync your mods every once in awhile. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
+### 2. I highly recommend [PrismLauncher](https://prismlauncher.org/), it's what I use and I can best support you. You can also use whatever launcher you have, but will need to manually update your mods with a command. If you want automatic mod sync you should use a launcher that supports pre-launch commands. MultiMC, ATLauncher, Hello Minecraft, and Modrinth supposedly support pre-launch commands but I haven't tried them.
 ### 3. Create a Minecraft 1.21.1 instance with NeoForge 21.1.256 modloader. Read above for the RAM allocation.
 ### 4. Launch the instance, then close Minecraft
 ### 5. Download the packwiz installer bootstrap jar at https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/v0.0.3 
