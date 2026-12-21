@@ -21,10 +21,13 @@ RAM ALLOCATION
 8 GB Laptops: 
 - Set 3072 MB RAM
 - Keep render distance at 6 chunks
-- Close browser and other unneeded apps. Discord might work but I can't test it.
+- Close browser and other apps. I would close discord unfortunately.
 
-16 GB Laptops/Desktops: 
+16 GB Laptops: 
 - Set 4096 MB RAM as default
+- Close browser and other unneeded apps. 
+
+16 GB+ Desktops:
 - Increase to 5120 MB RAM with shaders.
 
 My laptop 
